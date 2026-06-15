@@ -1,0 +1,1 @@
+.env package is used to read key value pairs from a .env file and set them as variables . 
