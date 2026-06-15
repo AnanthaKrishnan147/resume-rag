@@ -12,7 +12,7 @@ from langchain_text_splitters import RecursiveCharacterTextSplitter
 load_dotenv()
 
 client = genai.Client(
-   api_key = os.getenv("OPEN_AI_API_KEY")
+   api_key = os.getenv("API_KEY")
 ) 
 
 pdf_path = r"D:\resume_rag\a.pdf"
